@@ -1,0 +1,1 @@
+{"name": "xkcd-cli", "version": "0.1.0", "description": "CLI to fetch xkcd comics", "bin": {"xkcd": "./xkcd.js"}, "main": "xkcd.js", "scripts": {"start": "node xkcd.js"}, "keywords": ["xkcd", "comic", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
